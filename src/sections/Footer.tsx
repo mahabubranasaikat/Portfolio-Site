@@ -54,7 +54,7 @@ const Footer = () => {
               Saikat
             </div>
             <p className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed font-medium">
-              Software engineering student passionate about creating scalable, elegant, and real-world modern systems.
+              Software engineering fresher passionate about creating scalable, elegant, and real-world modern systems.
             </p>
             
             {/* Social Links */}

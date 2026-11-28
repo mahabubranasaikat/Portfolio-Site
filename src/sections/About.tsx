@@ -165,7 +165,7 @@ const About = () => {
           <div className="lg:col-span-8 space-y-8 order-2 lg:order-1">
             {/* Bio - Now aligned horizontally with 7+ Projects stats on the right */}
             <p className="about-content text-slate-600 dark:text-gray-300 text-base leading-relaxed max-w-2xl font-medium pt-1">
-              Hi,I am a Software Engineering student at SUST, passionate about building scalable, reliable, and real-world modern systems that create a meaningful impact on society.
+              Hi,I am a Software Engineering fresher at SUST, passionate about building scalable, reliable, and real-world modern systems that create a meaningful impact on society.
             </p>
 
             {/* Key Technical Skills with Rich Hover Effects */}

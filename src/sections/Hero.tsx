@@ -128,7 +128,7 @@ const Hero = () => {
 
               {/* Pill Title Text */}
               <span className="relative z-10 text-[11px] sm:text-xs font-mono font-bold tracking-[0.16em] text-slate-800 dark:text-gray-200 uppercase">
-                Software Engineering Student
+                Software Engineering Fresher
               </span>
             </div>
 
